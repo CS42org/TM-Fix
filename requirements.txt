@@ -1,0 +1,6 @@
+numpy==1.24.0
+opencv-python==4.8.1.78
+protobuf
+matplotlib==3.7.1
+Pillow==10.2.0
+tensorflow==2.12.1
